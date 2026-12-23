@@ -1,11 +1,45 @@
-# Labforged
+<p align="center">
+  <img src="https://raw.githubusercontent.com/labforged/.github/main/profile/assets/banner.png" alt="Labforged: tried in the lab, forged in real use" width="100%">
+</p>
 
-**Independent lab building open source tools for developers and their AI agents.**
+<p align="center">
+  <strong>Independent lab building open source tools for developers and their AI agents.</strong><br>
+  Ideas are tried out here first and released once they hold up in real use.
+</p>
 
-Ideas are tried out here first and released once they hold up in real use.
+<p align="center">
+  <a href="#projects">Projects</a> ·
+  <a href="#from-idea-to-release">From idea to release</a> ·
+  <a href="#principles">Principles</a>
+</p>
+
+---
 
 ## Projects
 
-| Project | What it is | Status |
+| Project | What it is | Stage |
 |---|---|---|
-| **Busia** | A shared state bus for AI coding agents, so agents of different people can work on the same code without collisions | Prototype, not public yet |
+| **Busia** | A shared state bus for AI coding agents, so agents of different people can work on the same code without collisions | ![Lab](https://img.shields.io/badge/lab-prototype-4f97b8?style=flat-square&labelColor=0d1117) |
+
+Busia is not public yet. Its repository will appear here when it is ready to be used by others.
+
+---
+
+## From idea to release
+
+Every project says which stage it is in, so you know what to expect from it.
+
+| Stage | What it means |
+|---|---|
+| ![Lab](https://img.shields.io/badge/1-LAB-4f97b8?style=for-the-badge&labelColor=0d1117) | A prototype. The idea is being tried out and anything can change. |
+| ![Forge](https://img.shields.io/badge/2-FORGE-f0701c?style=for-the-badge&labelColor=0d1117) | In real use. It is being fixed and hardened with what that use teaches. |
+| ![Released](https://img.shields.io/badge/3-RELEASED-3fb950?style=for-the-badge&labelColor=0d1117) | Public and documented, ready for others to install and use. |
+
+---
+
+## Principles
+
+- **Small, clear and easy to audit.** One person should be able to read it, understand it and maintain it.
+- **Complexity only when it solves a real problem.**
+- **Honest status.** The documentation describes what exists, not what we wish existed.
+- **Tested before it is claimed.** If something has not been checked, the project says so.
