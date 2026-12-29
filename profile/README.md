@@ -3,25 +3,30 @@
 </p>
 
 <p align="center">
-  <strong>Independent lab building open source tools for developers and their AI agents.</strong><br>
+  <strong>Independent lab building open source software: systems, apps and tools for real problems.</strong><br>
   Ideas are tried out here first and released once they hold up in real use.
 </p>
 
 <p align="center">
-  <a href="#projects">Projects</a> ·
+  <a href="#what-we-build">What we build</a> ·
   <a href="#from-idea-to-release">From idea to release</a> ·
   <a href="#principles">Principles</a>
 </p>
 
 ---
 
-## Projects
+## What we build
 
-| Project | What it is | Stage |
-|---|---|---|
-| **Busia** | A shared state bus for AI coding agents, so agents of different people can work on the same code without collisions | ![Lab](https://img.shields.io/badge/lab-prototype-4f97b8?style=flat-square&labelColor=0d1117) |
+There is no single specialty here. A project starts with a problem worth solving, and the technology is chosen afterwards.
 
-Busia is not public yet. Its repository will appear here when it is ready to be used by others.
+| Area | What it covers |
+|---|---|
+| **Systems** | Linux-based systems shaped for one specific job, ready to boot and use. |
+| **Apps** | Web and Android apps for concrete needs, at work and in daily life. |
+| **Tools** | Desktop and command-line utilities that make everyday tasks simpler. |
+| **Experiments** | Small projects made to understand how something works by building it. |
+
+No project is public yet. Each repository will appear here when it is ready to be used by others.
 
 ---
 
