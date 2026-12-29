@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Independent lab building open source software: systems, apps and tools for real problems.</strong><br>
+  <strong>Independent lab building systems, apps and tools for real problems.</strong><br>
   Ideas are tried out here first and released once they hold up in real use.
 </p>
 
@@ -26,7 +26,7 @@ There is no single specialty here. A project starts with a problem worth solving
 | **Tools** | Desktop and command-line utilities that make everyday tasks simpler. |
 | **Experiments** | Small projects made to understand how something works by building it. |
 
-No project is public yet. Each repository will appear here when it is ready to be used by others.
+Nothing has been released yet. Each project will appear here when it is ready to be used by others.
 
 ---
 
@@ -38,7 +38,7 @@ Every project says which stage it is in, so you know what to expect from it.
 |---|---|
 | ![Lab](https://img.shields.io/badge/1-LAB-4f97b8?style=for-the-badge&labelColor=0d1117) | A prototype. The idea is being tried out and anything can change. |
 | ![Forge](https://img.shields.io/badge/2-FORGE-f0701c?style=for-the-badge&labelColor=0d1117) | In real use. It is being fixed and hardened with what that use teaches. |
-| ![Released](https://img.shields.io/badge/3-RELEASED-3fb950?style=for-the-badge&labelColor=0d1117) | Public and documented, ready for others to install and use. |
+| ![Released](https://img.shields.io/badge/3-RELEASED-3fb950?style=for-the-badge&labelColor=0d1117) | Finished and documented, ready for others to use. |
 
 ---
 
